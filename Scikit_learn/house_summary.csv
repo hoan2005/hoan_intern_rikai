@@ -1,0 +1,10 @@
+item,value
+skew_raw,1.7409
+skew_log,0.1247
+baseline_cv_rmse,0.1426
+best_ensemble_cv_rmse,0.131
+tuned_cv_rmse,0.1233
+tuning_worth_it,0.0
+test_rmse,0.1333
+median_abs_pct_error,0.0602
+typical_error_200k,28508.4776
